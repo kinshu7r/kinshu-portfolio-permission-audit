@@ -1,0 +1,36 @@
+{
+  "as_of": "2026-12-14",
+  "use": "pitch",
+  "samples": [
+    {
+      "id": "sample-a",
+      "approved": true,
+      "uses": [
+        "pitch"
+      ],
+      "expires": "2026-12-14"
+    },
+    {
+      "id": "sample-b",
+      "approved": true,
+      "uses": [
+        "pitch"
+      ],
+      "expires": "2026-12-13"
+    },
+    {
+      "id": "sample-c",
+      "approved": false,
+      "uses": [
+        "pitch"
+      ]
+    },
+    {
+      "id": "sample-d",
+      "approved": true,
+      "uses": [
+        "website"
+      ]
+    }
+  ]
+}

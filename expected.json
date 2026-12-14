@@ -1,0 +1,19 @@
+{
+  "approved_ids": [
+    "sample-a"
+  ],
+  "withheld": [
+    {
+      "id": "sample-b",
+      "reason": "expired"
+    },
+    {
+      "id": "sample-c",
+      "reason": "permission_missing"
+    },
+    {
+      "id": "sample-d",
+      "reason": "use_not_approved"
+    }
+  ]
+}
